@@ -1,0 +1,22 @@
+{
+  "name": "Swakriti",
+  "short_name": "Swakriti",
+  "description": "Customize your outfit",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://ik.imagekit.io/swakriti2024/Logo/Secondary%20Logo.png?updatedAt=1755147289903",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
